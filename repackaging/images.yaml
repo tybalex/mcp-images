@@ -94,7 +94,7 @@ images:
   - name: postgresql
     type: python
     package: postgres-mcp
-    version: 0.3.0
+    version: 0.4.0
   - name: supabase
     type: node
     package: "@supabase/mcp-server-supabase"
